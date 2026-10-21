@@ -126,6 +126,21 @@ Intelligent surveillance system leveraging computer vision to detect anomalies a
 </td>
 <td width="50%" valign="top">
 
+### 🛡️ Pradhama
+> *AI-based harness for a Media Triage Processing Pipeline*
+
+Complete automation pipeline for police cases
+
+![Python](https://img.shields.io/badge/Python-black?style=flat-square&logo=python)
+![OpenCV](https://img.shields.io/badge/OpenCV-black?style=flat-square&logo=opencv)
+![FastAPI](https://img.shields.io/badge/FastAPI-black?style=flat-square&logo=fastapi)
+
+[`→ View Repo`](https://github.com/Ganga-B-Nair)
+
+</td>
+<td width="50%" valign="top">
+
+
 
 </table>
 
